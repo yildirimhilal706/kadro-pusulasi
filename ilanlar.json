@@ -487,6 +487,52 @@
    "ydsMin": null
   },
   {
+   "id": "bursabb-zabita",
+   "aGrubu": false,
+   "adimlar": [
+    "4–8 Ocak 2027 arasında belgelerle şahsen başvur (Ana Hizmet Binası, Uludağ Eğitim Salonu evrak birimi).",
+    "Boy-kilo ve yaş şartlarını kontrol et.",
+    "Sınav tarihini belediye duyurularından takip et."
+   ],
+   "basTarih": "2027-01-04",
+   "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf",
+   "belgeler": [
+    "Diploma",
+    "2026 KPSS sonuç belgesi",
+    "B sınıfı sürücü belgesi",
+    "Başvuru formu ve fotoğraf"
+   ],
+   "boy": true,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-11-30T08:59:00+03:00",
+   "il": "Bursa",
+   "kadro": "Zabıta memuru",
+   "kategori": [],
+   "kaynak": "https://www.kamuilantakvimi.com/ilanlar/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi-2026",
+   "kontenjan": "90 kişi (45 lisans: 35 iktisat/işletme/kamu yönetimi/siyaset bilimi/maliye, 10 turizm/İngilizce mütercim-tercümanlık; 45 ön lisans)",
+   "kontrol": [
+    "Resmi Gazete ilanı (resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf) okunamadı; bölüm listesi kamuilantakvimi özetinden, YBS listede görünmüyor."
+   ],
+   "kpssSart": "var",
+   "kurum": "Bursa Büyükşehir Belediyesi",
+   "kurumBilgi": "Bursa Büyükşehir Belediyesi, Bursa ilinin büyükşehir yerel yönetimidir.",
+   "minPuan": 70,
+   "ozet": "Bursa BB, 45'i lisans olmak üzere 90 zabıta memuru alacak; lisans için KPSS P3 en az 70 isteniyor. Lisans kontenjanı iktisat, işletme, kamu yönetimi, siyaset bilimi, maliye ve turizm/mütercim-tercümanlık bölümlerine ayrılmış; YBS yok.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Belediye tarafından sözlü/uygulamalı sınav (ayrıntı ilanda).",
+   "sonTarih": "2027-01-08",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 30,
+   "ybs": "yok",
+   "ydsMin": null
+  },
+  {
    "id": "dika-uzman",
    "aGrubu": true,
    "adimlar": [
@@ -898,6 +944,55 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
+   "ydsMin": null
+  },
+  {
+   "id": "hsk-memur-2026",
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilan metnini HSK sitesinden oku, kadro bazındaki bölüm ve sertifika şartını kontrol et.",
+    "14–18 Aralık 2026 arasında e-Devlet ile Kariyer Kapısı'ndan başvur.",
+    "VHKİ için uygulamalı klavye (daktilo hızı) ve sözlü sınava hazırlan."
+   ],
+   "basTarih": "2026-12-14",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+   "belgeler": [
+    "Diploma / mezuniyet belgesi (e-Devlet)",
+    "2026 KPSS sonuç belgesi",
+    "Bilgisayar işletmenliği sertifikası (VHKİ için, gerekiyorsa)"
+   ],
+   "boy": false,
+   "cvEslesme": "İstatistikçi ve veri işletmeni görevlerinde SQL, Excel ve veri analizi deneyimi doğrudan işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-11-30T08:59:00+03:00",
+   "il": "Ankara",
+   "kadro": "İstatistikçi (1) · Veri hazırlama ve kontrol işletmeni (VHKİ, 7)",
+   "kategori": [
+    "bilisim"
+   ],
+   "kaynak": "https://www.kamuilantakvimi.com/ilanlar/hsk-8-memur-alimi-2026",
+   "kontenjan": "8 kişi",
+   "kontrol": [
+    "Resmi ilan metni (hsk.gov.tr/Eklentiler/271120261016duyuru-metnipdf.pdf) okunamadı; bilgiler kamuilantakvimi özetinden.",
+    "İstatistikçi için aranan bölümler belirsiz (\"ilgili fakülte bölümü\").",
+    "VHKİ: bilgisayar/adalet/ticaret bölümleri ya da kabul edilen bilgisayar (daktilo) sertifikası isteniyor; lisans mezununun herhangi bölüm + sertifika ile başvurup başvuramayacağı ve yaş sınırı teyit edilmeli."
+   ],
+   "kpssSart": "var",
+   "kurum": "Hâkimler ve Savcılar Kurulu (HSK)",
+   "kurumBilgi": "Hâkimler ve Savcılar Kurulu, yargı mensuplarının özlük işlerini yürüten anayasal kuruldur; merkezi Ankara'dadır.",
+   "minPuan": 70,
+   "ozet": "HSK, 1 istatistikçi ve 7 VHKİ olmak üzere 8 memur alacak; lisans için KPSS P3 ve en az 70 puan aranıyor. VHKİ'de bilgisayar sertifikası yolu bulunduğundan YBS mezunu için resmi metindeki bölüm/sertifika şartı kontrol edilmeli.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": true,
+   "sinav": "VHKİ: uygulamalı klavye sınavı + sözlü sınav; istatistikçi: sözlü sınav (özete göre).",
+   "sonTarih": "2026-12-18",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "kontrol",
    "ydsMin": null
   },
   {
