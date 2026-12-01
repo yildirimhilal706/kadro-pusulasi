@@ -1,7 +1,6 @@
 {
  "ilanlar": [
   {
-   "id": "abb-mufettis-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı ankara.bel.tr'den indir, tablodaki bölüm ve puan türünü kontrol et",
@@ -51,10 +50,10 @@
    "yasUst": 35,
    "ybs": "kontrol",
    "ydsArti": "Yazılı sınavda yabancı dil (İngilizce/Almanca/Fransızca) bölümü var, en az 60 not",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "abb-mufettis-yrd"
   },
   {
-   "id": "afad-denetci-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı Kariyer Kapısı'ndan oku, bölüm ve puan türünü kontrol et",
@@ -106,10 +105,10 @@
    "tur": "kurum",
    "yasUst": 34,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "afad-denetci-yrd"
   },
   {
-   "id": "afad-uzman-yrd",
    "aGrubu": true,
    "adimlar": [
     "Kariyer Kapısı'nda AFAD uzman yardımcılığı ilanını aç",
@@ -157,10 +156,10 @@
    "yasUst": 34,
    "ybs": "yok",
    "ydsArti": "YDS/e-YDS (İngilizce, Almanca, Fransızca) en az 70 veya eşdeğeri; sonuç 23.11.2024 sonrası açıklanmış olmalı",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "afad-uzman-yrd"
   },
   {
-   "id": "akhisar-memur",
    "aGrubu": false,
    "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
@@ -205,10 +204,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "akhisar-memur"
   },
   {
-   "id": "anadolu-uni-sozlesmeli",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı'nda Anadolu Üniversitesi ilanını aç, unvan ve bölüm şartını oku",
@@ -249,10 +248,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "anadolu-uni-sozlesmeli"
   },
   {
-   "id": "asarcik-memur",
    "aGrubu": false,
    "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
@@ -298,10 +297,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "asarcik-memur"
   },
   {
-   "id": "atk-buro-2026",
    "aGrubu": false,
    "adimlar": [
     "Resmi Gazete (20.11.2026, sayı 33436) Ek-1 tablosunda büro personeli satırlarının bölüm listesini kontrol et",
@@ -344,10 +343,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "atk-buro-2026"
   },
   {
-   "id": "aybu-sistem-uzmani",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilanı oku, bölüm ve deneyim şartını kontrol et",
@@ -394,10 +393,10 @@
    "yasUst": null,
    "ybs": "yok",
    "ydsArti": "Puanlamada %30 YDS (yoksa 0 sayılır)",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "aybu-sistem-uzmani"
   },
   {
-   "id": "bddk-2026",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru (yalnızca bir alan)"
@@ -435,10 +434,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "kabul",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "bddk-2026"
   },
   {
-   "id": "bergama-memur",
    "aGrubu": false,
    "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
@@ -484,10 +483,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "bergama-memur"
   },
   {
-   "id": "bursabb-zabita",
    "aGrubu": false,
    "adimlar": [
     "4–8 Ocak 2027 arasında belgelerle şahsen başvur (Ana Hizmet Binası, Uludağ Eğitim Salonu evrak birimi).",
@@ -530,10 +529,10 @@
    "tur": "belediye",
    "yasUst": 30,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "bursabb-zabita"
   },
   {
-   "id": "dika-uzman",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilan metnini dika.org.tr'den indir ve bölüm/puan türü tablosunu kontrol et",
@@ -582,10 +581,10 @@
    "yasUst": null,
    "ybs": "yok",
    "ydsArti": "YDS/e-YDS en az 70 (son 5 yıl) veya ÖSYM denkliği; YÖKDİL kabul edilmez",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "dika-uzman"
   },
   {
-   "id": "doganyol-cozumleyici",
    "aGrubu": false,
    "adimlar": [
     "İlan metnini ve kadro tablosunu belediye sitesinden kontrol et",
@@ -634,10 +633,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "doganyol-cozumleyici"
   },
   {
-   "id": "doka-uzman",
    "aGrubu": false,
    "basTarih": "2026-11-23",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
@@ -666,10 +665,55 @@
    "tur": "ajans",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "doka-uzman"
   },
   {
-   "id": "eyyubiye-zabita",
+   "aGrubu": false,
+   "adimlar": [
+    "İlanı oku",
+    "9 Aralık 2026'ya kadar e-posta veya şahsen/iadeli taahhütlü posta ile başvur",
+    "Sözlü sınava gir (6–7 Ocak 2027)"
+   ],
+   "basTarih": "2026-11-30",
+   "basvuruUrl": "https://ilan.memurlar.net/ilan/86827/elazig-il-ozel-idaresi-3-sozlesmeli-personel-alacak.html",
+   "belgeler": [
+    "Diploma",
+    "KPSS sonuç belgesi",
+    "Başvuru dilekçesi ve ilandaki diğer belgeler"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-01T12:00:00+03:00",
+   "il": "Elazığ",
+   "kadro": "Sözleşmeli psikolog (2) · sosyal çalışmacı (1)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/86827/elazig-il-ozel-idaresi-3-sozlesmeli-personel-alacak.html",
+   "kontenjan": "3",
+   "kontrol": [
+    "Yalnızca Psikoloji ve Sosyal Hizmetler lisans bölümleri kabul ediliyor"
+   ],
+   "kpssSart": "var",
+   "kurum": "Elazığ İl Özel İdaresi",
+   "kurumBilgi": "Elazığ İl Özel İdaresi, il genelinde yerel hizmetleri yürüten mahalli idaredir.",
+   "minPuan": 60,
+   "ozet": "Elazığ İl Özel İdaresi, 2026 KPSS P3'ten en az 60 puanla 2 psikolog ve 1 sosyal çalışmacıyı sözlü sınavla sözleşmeli alacak. Yalnızca psikoloji ve sosyal hizmetler mezunları başvurabiliyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü sınav 6.01.2027 (psikolog) ve 7.01.2027 (sosyal çalışmacı), Elazığ; atamaya esas puan sözlü puan ile KPSS ortalaması.",
+   "sonTarih": "2026-12-09",
+   "sozlesme": "sozlesmeli",
+   "tur": "belediye",
+   "yasUst": null,
+   "ybs": "yok",
+   "ydsMin": null,
+   "id": "elazig-ioi-sozlesmeli"
+  },
+  {
    "aGrubu": false,
    "adimlar": [
     "7–10 Aralık mesai saatlerinde şahsen başvur",
@@ -705,10 +749,10 @@
    "tur": "belediye",
    "yasUst": 30,
    "ybs": "herhangi",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "eyyubiye-zabita"
   },
   {
-   "id": "gib-avukat-2026",
    "aGrubu": false,
    "adimlar": [
     "2–9 Aralık 2026 17.00'ye kadar e-Devlet/Kariyer Kapısı üzerinden başvur",
@@ -751,10 +795,60 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "gib-avukat-2026"
   },
   {
-   "id": "gib-guy-2026-2",
+   "aGrubu": true,
+   "adimlar": [
+    "memurlar.net/gib.gov.tr'deki ilanı oku",
+    "13–20 Ocak 2027 arasında ais.osym.gov.tr üzerinden ön başvuru yap",
+    "29 Ocak–3 Şubat 2027 arasında nihai başvuruyu tamamla",
+    "27 Şubat 2027'deki e-sınava gir"
+   ],
+   "basTarih": "2027-01-13",
+   "basvuruUrl": "https://ais.osym.gov.tr",
+   "belgeler": [
+    "ÖSYM aday şifresi",
+    "Sınav ücreti (ÖSYM belirler)",
+    "Sınavda geçerli kimlik belgesi"
+   ],
+   "boy": false,
+   "cvEslesme": "Python/SQL ile veri analizi, vergi verileri üzerinde raporlama ve analiz işlerinde işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-01T12:00:00+03:00",
+   "il": "Ankara",
+   "kadro": "Devlet gelir uzman yardımcısı (merkez teşkilatı)",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-uzman-yardimcisi-alacak.html",
+   "kontenjan": "40",
+   "kontrol": [
+    "2025 veya 2026 KPSS'de P17, P18, P22, P23, P47 veya P48'den en az 70 isteniyor (A grubu); adayın A grubu puanı yok",
+    "Kabul listesinde 'iktisadi ve idari bilimler fakülteleri' var; YBS adı ayrıca geçmiyor",
+    "Ön başvuru ÖSYM'de 13–20 Ocak 2027; nihai başvuru 29 Ocak–3 Şubat 2027, geç başvuru 8 Şubat 2027",
+    "1992-01-01 ve sonrası doğumlu olmak",
+    "Yazılı sınav konu listesi görselde, okunamadı"
+   ],
+   "kpssSart": "var",
+   "kurum": "Gelir İdaresi Başkanlığı",
+   "kurumBilgi": "Gelir İdaresi Başkanlığı, Hazine ve Maliye Bakanlığı'na bağlı olarak vergi tahsilatı ve vergi politikası uygulamalarını yürütür.",
+   "minPuan": 70,
+   "ozet": "Gelir İdaresi Başkanlığı, merkez teşkilatı için 40 devlet gelir uzman yardımcısını ÖSYM e-sınavı ve sözlü sınavla alacak. Başvuru için KPSS A grubu puan türlerinden en az 70 ve hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültesi mezuniyeti gerekiyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı elektronik sınav 27.02.2027 13:45, ÖSYM Ankara e-Sınav Merkezi (60 soru, 90 dk); ardından sözlü sınav.",
+   "sonTarih": "2027-01-20",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": 35,
+   "ybs": "iibf",
+   "ydsMin": null,
+   "id": "gib-devlet-gelir-uy-2027"
+  },
+  {
    "aGrubu": true,
    "basTarih": "2026-10-30",
    "boy": false,
@@ -782,10 +876,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "gib-guy-2026-2"
   },
   {
-   "id": "gop-zabita",
    "aGrubu": false,
    "basTarih": "2026-12-07",
    "boy": true,
@@ -810,10 +904,10 @@
    "tur": "belediye",
    "yasUst": 30,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "gop-zabita"
   },
   {
-   "id": "gundogmus-memur",
    "aGrubu": false,
    "adimlar": [
     "Belediye sitesinden ilan görselini/tablosunu inceleyip memur kadrosunun bölüm şartını kontrol et",
@@ -857,10 +951,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "gundogmus-memur"
   },
   {
-   "id": "halkbank-uy-2026",
    "aGrubu": false,
    "adimlar": [
     "ais.anadolu.edu.tr üzerinden başvuru ve ücret ödemesi",
@@ -896,10 +990,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kabul",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "halkbank-uy-2026"
   },
   {
-   "id": "hmb-hazine-kontrolor",
    "aGrubu": true,
    "adimlar": [
     "Resmî Gazete'deki ilan metnini oku, puan türü ve fakülte şartlarını kontrol et",
@@ -944,10 +1038,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "hmb-hazine-kontrolor"
   },
   {
-   "id": "hsk-memur-2026",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilan metnini HSK sitesinden oku, kadro bazındaki bölüm ve sertifika şartını kontrol et.",
@@ -993,10 +1087,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "hsk-memur-2026"
   },
   {
-   "id": "icisleri-kaymakam-adayi",
    "aGrubu": true,
    "adimlar": [
     "Bölüm uygunluğunu ve %80 müfredat şartını kontrol et",
@@ -1042,10 +1136,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "icisleri-kaymakam-adayi"
   },
   {
-   "id": "icisleri-sozlesmeli-2026",
    "aGrubu": false,
    "adimlar": [
     "icisleri.gov.tr Duyurular bölümünden resmi ilanı ve Ek-1 tablolarını indir",
@@ -1096,10 +1190,10 @@
    "yasUst": null,
    "ybs": "iibf",
    "ydsArti": "Programcı pozisyonu için en az D (60) YDS/e-YDS veya denk belge",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "icisleri-sozlesmeli-2026"
   },
   {
-   "id": "iletisim-uy-2026",
    "aGrubu": false,
    "adimlar": [
     "ais.gazi.edu.tr (GAZİÖDM) üzerinden başvuru ve sınav ücreti"
@@ -1130,10 +1224,59 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "iletisim-uy-2026"
   },
   {
-   "id": "iskur-bilisim",
+   "aGrubu": true,
+   "adimlar": [
+    "Resmi Gazete 29.11.2026 tarihli ilanı oku",
+    "21–28 Aralık 2026 arasında e-Devlet 'İSKİ İş Başvurusu' üzerinden başvur; 'Başvuru Tamamlandı' ibaresini kontrol et",
+    "4 Ocak 2027'de yazılı sınava çağrılanlar listesini kontrol et",
+    "11 Ocak 2027'deki yazılı sınava gir"
+   ],
+   "basTarih": "2026-12-21",
+   "basvuruUrl": "https://www.turkiye.gov.tr",
+   "belgeler": [
+    "Mezuniyet, nüfus, KPSS ve askerlik bilgileri e-Devlet'ten otomatik çekilir",
+    "Sınavda geçerli fotoğraflı kimlik belgesi"
+   ],
+   "boy": false,
+   "cvEslesme": "Excel ve veri analizi becerisi denetimde mali kayıtları incelemede işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-01T12:00:00+03:00",
+   "il": "İstanbul",
+   "kadro": "Müfettiş yardımcısı",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://kadroatlasi.com.tr/ilan/mudurlugu-2026-11-29-rg12237",
+   "kontenjan": "5",
+   "kontrol": [
+    "2025 veya 2026 KPSS A grubu P48'den en az 70 isteniyor; adayın A grubu puanı yok",
+    "Kabul listesinde 'iktisadi ve idari bilimler fakülteleri' var; YBS adı ayrıca geçmiyor",
+    "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (1992-01-01 ve sonrası doğum); kaynaklar arasında ifade farkı var, İSKİ'ye teyit ettir",
+    "Bu sınava en fazla 2 kez katılmış olmak",
+    "KPSS sıralamasına göre ilk 100 aday yazılı sınava çağrılır"
+   ],
+   "kpssSart": "var",
+   "kurum": "İSKİ Genel Müdürlüğü (İstanbul Büyükşehir Belediyesi) · Rehberlik ve Teftiş Kurulu",
+   "kurumBilgi": "İSKİ, İstanbul'un su ve kanalizasyon hizmetlerini yürüten İBB'ye bağlı genel müdürlüktür. Müfettişler idarenin birim ve işlemlerini denetler.",
+   "minPuan": 70,
+   "ozet": "İSKİ, Rehberlik ve Teftiş Kurulu için 5 müfettiş yardımcısını yazılı ve sözlü sınavla alacak. Başvuru için KPSS A grubu P48'den en az 70 puan ve hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültesi mezuniyeti gerekiyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı sınav 11.01.2027 09:00, İSKİ Genel Müdürlüğü C Blok (Eyüpsultan): hukuk, ekonomi, maliye, muhasebe 25'er soru, 120 dk, her gruptan en az 70. Ardından sözlü sınav (en az 70); başarı puanı yazılı ve sözlü ortalaması.",
+   "sonTarih": "2026-12-28",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 35,
+   "ybs": "iibf",
+   "ydsMin": null,
+   "id": "iski-mufettis-yrd"
+  },
+  {
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru"
@@ -1165,10 +1308,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "iskur-bilisim"
   },
   {
-   "id": "istka-uzman",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru"
@@ -1199,10 +1342,10 @@
    "tur": "ajans",
    "yasUst": null,
    "ybs": "kabul",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "istka-uzman"
   },
   {
-   "id": "izmirbb-zabita",
    "aGrubu": false,
    "basTarih": "2026-11-30",
    "boy": true,
@@ -1227,10 +1370,10 @@
    "tur": "belediye",
    "yasUst": 30,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "izmirbb-zabita"
   },
   {
-   "id": "jandarma-memur",
    "aGrubu": false,
    "adimlar": [
     "Jandarma ve Sahil Güvenlik Akademisi Personel Temin Sistemi'ne e-Devlet ile gir",
@@ -1271,10 +1414,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "jandarma-memur"
   },
   {
-   "id": "karsiyaka-bilgisayar",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilan PDF'ini belediye sitesinden indir, bölüm listesini kontrol et",
@@ -1319,10 +1462,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "karsiyaka-bilgisayar"
   },
   {
-   "id": "kdk-uzman-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmî Gazete'deki ilan metnini oku, Grup II şartlarını kontrol et",
@@ -1365,10 +1508,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "kdk-uzman-yrd"
   },
   {
-   "id": "kik-uzman-yrd",
    "aGrubu": true,
    "basTarih": "2026-11-09",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
@@ -1395,10 +1538,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "kik-uzman-yrd"
   },
   {
-   "id": "kocaeli-isu-mufettis-yrd",
    "aGrubu": true,
    "adimlar": [
     "İSU'nun resmi ilan metnini oku, bölüm ve puan şartlarını doğrula",
@@ -1441,10 +1584,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "kocaeli-isu-mufettis-yrd"
   },
   {
-   "id": "kpss-2026-2",
    "aGrubu": false,
    "adimlar": [
     "Kılavuz yayımlanınca Tablo-1 (lisans) ve nitelik kodları tablosunu indir",
@@ -1483,10 +1626,10 @@
    "tur": "merkezi",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "kpss-2026-2"
   },
   {
-   "id": "ktb-uzman-yrd",
    "aGrubu": false,
    "adimlar": [
     "Resmî Gazete'deki ilanı oku, bölüm ve puan türü tablosunu kontrol et",
@@ -1532,10 +1675,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "ktb-uzman-yrd"
   },
   {
-   "id": "mersin-sistem-yoneticisi",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilanı mersin.edu.tr'den oku",
@@ -1580,10 +1723,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "mersin-sistem-yoneticisi"
   },
   {
-   "id": "mudurnu-sozlesmeli",
    "aGrubu": false,
    "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
@@ -1629,10 +1772,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "mudurnu-sozlesmeli"
   },
   {
-   "id": "myk-uzman-yrd",
    "aGrubu": false,
    "adimlar": [
     "İŞKUR e-Şube'ye İş Arayan olarak gir",
@@ -1688,10 +1831,10 @@
    "yasUst": 35,
    "ybs": "kabul",
    "ydsArti": "YDS/e-YDS en az 70, son 3 yıl içinde",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "myk-uzman-yrd"
   },
   {
-   "id": "ndk-bilisim",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru"
@@ -1725,10 +1868,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "ndk-bilisim"
   },
   {
-   "id": "ogm-mufettis",
    "aGrubu": true,
    "basTarih": "2026-10-26",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
@@ -1755,10 +1898,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "ogm-mufettis"
   },
   {
-   "id": "oka-buro",
    "aGrubu": false,
    "adimlar": [
     "e-Devlet'te 'Orta Karadeniz Kalkınma Ajansı – Kariyer Kapısı Kamu İşe Alım' hizmetine gir",
@@ -1802,10 +1945,10 @@
    "yasUst": null,
    "ybs": "kabul",
    "ydsArti": "YDS zorunlu değil; en az 50 YDS tercih sebebi",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "oka-buro"
   },
   {
-   "id": "oka-uzman",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru"
@@ -1836,10 +1979,10 @@
    "tur": "ajans",
    "yasUst": null,
    "ybs": "kabul",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "oka-uzman"
   },
   {
-   "id": "oran-buro",
    "aGrubu": false,
    "basTarih": "2026-11-09",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
@@ -1867,10 +2010,10 @@
    "tur": "ajans",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "oran-buro"
   },
   {
-   "id": "peras-denizli-buro",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilan PDF'ini İŞKUR sitesinden oku",
@@ -1912,10 +2055,10 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "herhangi",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "peras-denizli-buro"
   },
   {
-   "id": "rekabet-uzman-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı kamuilan.sbb.gov.tr veya rekabet.gov.tr'den indir, grup ve bölüm tablosunu kontrol et",
@@ -1964,10 +2107,10 @@
    "yasUst": 35,
    "ybs": "iibf",
    "ydsArti": "YDS aranmıyor; yazılı sınavdaki İngilizce bölümünden en az 70 gerekir",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "rekabet-uzman-yrd"
   },
   {
-   "id": "saglik-mufettis-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı Sağlık Bakanlığı Teftiş Kurulu sitesinden oku",
@@ -2012,10 +2155,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "saglik-mufettis-yrd"
   },
   {
-   "id": "sahil-guvenlik-memur",
    "aGrubu": false,
    "adimlar": [
     "www.sg.gov.tr'den 2026 bilgilendirme kılavuzunu indir, mali işler/tedarik uzmanı bölüm şartlarını kontrol et",
@@ -2058,10 +2201,10 @@
    "tur": "kurum",
    "yasUst": 36,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "sahil-guvenlik-memur"
   },
   {
-   "id": "sayistay-bilisim",
    "aGrubu": false,
    "adimlar": [
     "İlan metnindeki bölüm listesini ve pozisyon şartlarını kontrol et",
@@ -2109,10 +2252,10 @@
    "yasUst": null,
    "ybs": "kabul",
    "ydsArti": "YDS en az D düzeyi veya denkliği kabul edilen uluslararası belge (tüm pozisyonlar)",
-   "ydsMin": 60
+   "ydsMin": 60,
+   "id": "sayistay-bilisim"
   },
   {
-   "id": "selcuk-bilisim",
    "aGrubu": false,
    "adimlar": [
     "Resmi ilanı selcuk.edu.tr'den oku, bölüm ve deneyim şartını kontrol et",
@@ -2161,10 +2304,10 @@
    "yasUst": null,
    "ybs": "kontrol",
    "ydsArti": "Puanlamada %30 yabancı dil puanı",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "selcuk-bilisim"
   },
   {
-   "id": "sgk-denetmen-yrd",
    "aGrubu": true,
    "adimlar": [
     "9–22 Kasım arasında e-Devlet üzerinden SGK Kariyer Kapısı Kamu İşe Alım hizmetinden başvur",
@@ -2214,10 +2357,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "iibf",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "sgk-denetmen-yrd"
   },
   {
-   "id": "sgk-mufettis-yrd",
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı sgk.gov.tr'den oku, bölüm listesini kontrol et",
@@ -2264,10 +2407,10 @@
    "yasUst": 35,
    "ybs": "iibf",
    "ydsArti": "YDS şartı yok; yazılı sınavda yabancı dil (İngilizce/Fransızca/Almanca) konusu var",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "sgk-mufettis-yrd"
   },
   {
-   "id": "sile-zabita",
    "aGrubu": false,
    "adimlar": [
     "İlan metnini ve istenen belgeleri belediye sitesinden kontrol et",
@@ -2312,10 +2455,10 @@
    "tur": "belediye",
    "yasUst": 30,
    "ybs": "herhangi",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "sile-zabita"
   },
   {
-   "id": "ssb-sozlesmeli",
    "aGrubu": false,
    "adimlar": [
     "İlandaki bölüm ve uzmanlık alanı tablosunu kontrol et",
@@ -2359,10 +2502,10 @@
    "yasUst": 65,
    "ybs": "kontrol",
    "ydsArti": "Son 2 yılda YDS İngilizce 70 veya eşdeğeri",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "ssb-sozlesmeli"
   },
   {
-   "id": "tanoba-memur",
    "aGrubu": false,
    "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
@@ -2407,10 +2550,60 @@
    "tur": "belediye",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "tanoba-memur"
   },
   {
-   "id": "tcmb-bilisim-uy",
+   "aGrubu": false,
+   "adimlar": [
+    "Kariyer Kapısı'ndaki ilanı oku",
+    "14 Aralık 2026 23:59'a kadar e-Devlet/Kariyer Kapısı'ndan başvur",
+    "18 Aralık'ta sınava çağrılanlar listesini kontrol et"
+   ],
+   "basTarih": "2026-11-30",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
+   "belgeler": [
+    "Diploma ve KPSS e-Devlet'ten",
+    "Yabancı dil belgesi",
+    "Deneyimi gösteren SGK hizmet dökümü ve görev belgeleri"
+   ],
+   "boy": false,
+   "cvEslesme": "Python, SQL ve veri tabanı tasarımı yazılım geliştirme pozisyonlarıyla örtüşür; ancak bölüm ve deneyim şartı karşılanmıyor.",
+   "deneyimYil": 3,
+   "ehliyetB": false,
+   "eklenme": "2026-12-01T12:00:00+03:00",
+   "il": "İstanbul",
+   "kadro": "Sözleşmeli bilişim personeli · kıdemli ağ ve güvenlik uzmanı, (kıdemli) yazılım geliştirme uzmanı, sistem uzmanı",
+   "kategori": [
+    "bilisim"
+   ],
+   "kaynak": "https://kadroatlasi.com.tr/ilan/turk-alman-universitesi-2026-11-24-7cc8cb",
+   "kontenjan": "5",
+   "kontrol": [
+    "Yalnızca bilgisayar/yazılım/elektrik/elektronik/endüstri mühendisliği; 2 katı pozisyonlarda diğer mühendislikler, istatistik, matematik, fizik ve fen-edebiyat/eğitim fakültelerinin bilgisayar-teknoloji bölümleri de kabul; YBS listede yok",
+    "Kıdemli pozisyonlarda 5 yıl, diğerlerinde 3 yıl bilişim deneyimi isteniyor",
+    "Sıralama: KPSS P3 2026 %70 + yabancı dil %30; KPSS yoksa 70 sayılır"
+   ],
+   "kpssSart": "var",
+   "kurum": "Türk-Alman Üniversitesi",
+   "kurumBilgi": "Türk-Alman Üniversitesi, Türkiye ile Almanya arasındaki anlaşmayla İstanbul Beykoz'da kurulmuş devlet üniversitesidir.",
+   "minPuan": null,
+   "ozet": "Türk-Alman Üniversitesi, 5 sözleşmeli bilişim personelini yazılı ve sözlü sınavla alacak. Mühendislik ağırlıklı bölüm şartı, 3–5 yıl deneyim ve İngilizce belge isteniyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Yazılı 21–22.12.2026, sözlü 24.12.2026; yazılı ve sözlü %50'şer, 70 barajı.",
+   "sonTarih": "2026-12-14",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "yok",
+   "ydsArti": "YDS veya eşdeğeri İngilizce belgesi zorunlu; dil puanı sıralamada %30 ağırlıklı",
+   "ydsMin": null,
+   "id": "tau-bilisim"
+  },
+  {
    "aGrubu": false,
    "adimlar": [
     "insankaynaklari.tcmb.gov.tr üzerinden başvuru (16 Kasım 17.30'a kadar)"
@@ -2444,10 +2637,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "yok",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "tcmb-bilisim-uy"
   },
   {
-   "id": "tga-13",
    "aGrubu": false,
    "adimlar": [
     "TGA kariyer sayfasından Ek-1 tablosunu incele",
@@ -2482,10 +2675,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "tga-13"
   },
   {
-   "id": "vakifbank-mufettis-2026",
    "aGrubu": false,
    "basTarih": "2026-10-15",
    "boy": false,
@@ -2516,10 +2709,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "vakifbank-mufettis-2026"
   },
   {
-   "id": "yok-bilisim",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı üzerinden başvuru"
@@ -2551,10 +2744,10 @@
    "tur": "kurum",
    "yasUst": null,
    "ybs": "kontrol",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "yok-bilisim"
   },
   {
-   "id": "yokak-uzman-yrd",
    "aGrubu": true,
    "adimlar": [
     "yokak.gov.tr'deki ilanda Tablo I'i kontrol et",
@@ -2596,10 +2789,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "yok",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "yokak-uzman-yrd"
   },
   {
-   "id": "ytb-uzman-yrd",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı'nda 'YTB Uzman Yardımcılığı' ilanına başvur",
@@ -2639,10 +2832,10 @@
    "tur": "kurum",
    "yasUst": 35,
    "ybs": "kabul",
-   "ydsMin": 80
+   "ydsMin": 80,
+   "id": "ytb-uzman-yrd"
   },
   {
-   "id": "ytu-bilisim",
    "aGrubu": false,
    "adimlar": [
     "Kariyer Kapısı'ndan ilanı incele",
@@ -2687,10 +2880,10 @@
    "yasUst": null,
    "ybs": "yok",
    "ydsArti": "Asgari yok; YDS sıralamada %30 ağırlıklı",
-   "ydsMin": null
+   "ydsMin": null,
+   "id": "ytu-bilisim"
   },
   {
-   "id": "zafer-uzman",
    "aGrubu": false,
    "basTarih": "2026-11-25",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
@@ -2718,7 +2911,8 @@
    "tur": "ajans",
    "yasUst": null,
    "ybs": "yok",
-   "ydsMin": 70
+   "ydsMin": 70,
+   "id": "zafer-uzman"
   }
  ]
 }
