@@ -399,6 +399,55 @@
   {
    "aGrubu": false,
    "adimlar": [
+    "basyayla.bel.tr'deki resmi ilandan unvan ve bölüm şartını kontrol et",
+    "6–8 Ocak 2027 arasında e-posta, şahsen veya posta ile Yazı İşleri Müdürlüğü'ne başvur",
+    "12 Ocak'ta sınava çağrılanlar listesini kontrol et"
+   ],
+   "basTarih": "2027-01-06",
+   "basvuruUrl": "https://www.basyayla.bel.tr",
+   "belgeler": [
+    "Nüfus cüzdanı fotokopisi",
+    "Diploma veya barkodlu mezuniyet belgesi",
+    "Sürücü belgesi fotokopisi",
+    "Doğrulama kodlu KPSS sonuç belgesi",
+    "2 biyometrik fotoğraf"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-02T08:59:23+03:00",
+   "il": "Karaman",
+   "kadro": "Tam zamanlı sözleşmeli personel (5393 s. Kanun md. 49)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87123/basyayla-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "kontenjan": "1",
+   "kontrol": [
+    "Unvan, bölüm ve asgari puan görsel tabloda; okunamadı (mühendis/tekniker çıkabilir)",
+    "Sayfa başlığında son başvuru 14 Aralık 2026 yazıyor, ilan metninde 6–8 Ocak 2027; basyayla.bel.tr'den teyit et",
+    "P3 puan türü ikincil kaynaktan; resmi tabloda doğrula"
+   ],
+   "kpssSart": "var",
+   "kurum": "Başyayla Belediyesi (Karaman)",
+   "kurumBilgi": "Karaman'ın Başyayla ilçesinin belediyesi.",
+   "minPuan": null,
+   "ozet": "Başyayla Belediyesi 1 tam zamanlı sözleşmeli personel alacak; B sınıfı ehliyet isteniyor. Başarı puanı sözlü sınav ile KPSS puanının ortalamasıyla belirleniyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü sınav 19 Ocak 2027, Başyayla Belediyesi meclis salonu; en az 60 ortalama.",
+   "sonTarih": "2027-01-08",
+   "sozlesme": "sozlesmeli",
+   "tur": "belediye",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "basyayla-sozlesmeli"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
     "Kariyer Kapısı üzerinden başvuru (yalnızca bir alan)"
    ],
    "basTarih": "2026-10-12",
@@ -1729,6 +1778,53 @@
   {
    "aGrubu": false,
    "adimlar": [
+    "mucur.bel.tr'deki resmi ilandan kadro, bölüm ve puan şartını kontrol et",
+    "18–20 Ocak 2027 arasında e-posta, şahsen veya iadeli taahhütlü posta ile Yazı İşleri Müdürlüğü'ne başvur",
+    "4 Şubat'ta sınava girecekler listesini kontrol et"
+   ],
+   "basTarih": "2027-01-18",
+   "basvuruUrl": "https://www.mucur.bel.tr",
+   "belgeler": [
+    "Diploma/mezuniyet belgesi",
+    "Doğrulama kodlu KPSS sonuç belgesi",
+    "Sürücü belgesi fotokopisi",
+    "Kimlik fotokopisi",
+    "Fotoğraf"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-02T08:59:23+03:00",
+   "il": "Kırşehir",
+   "kadro": "Memur",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87149/mucur-belediyesi-1-memur-alacak.html",
+   "kontenjan": "1",
+   "kontrol": [
+    "Öğrenim düzeyi, bölüm, puan türü ve asgari puan görsel tabloda; okunamadı",
+    "Kurumun Ekim 2026 ilanı lisans (İstatistik/İlköğretim Matematik/İşletme, P3 ≥55) idi; bu ilanın aynısı olup olmadığı doğrulanmadı",
+    "mucur.bel.tr'den resmi ilanı kontrol et"
+   ],
+   "kpssSart": "var",
+   "kurum": "Mucur Belediyesi (Kırşehir)",
+   "kurumBilgi": "Kırşehir'in Mucur ilçesinin belediyesi.",
+   "minPuan": null,
+   "ozet": "Mucur Belediyesi 1 memur alacak; B sınıfı ehliyet isteniyor. Başarı puanı sözlü sınav ile KPSS puanının ortalamasıyla belirleniyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Sözlü sınav 18 Şubat 2027, Mucur Belediyesi meclis salonu; en az 60 ortalama.",
+   "sonTarih": "2027-01-20",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "mucur-memur-2027"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
     "Uygunsa 14–25 Aralık arasında e-posta, şahsen veya iadeli posta ile Yazı İşleri Müdürlüğüne başvur",
     "Sınava çağrı listesini belediye sitesinden takip et"
@@ -2791,6 +2887,52 @@
    "ybs": "yok",
    "ydsMin": null,
    "id": "yokak-uzman-yrd"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilandaki Tablo-1'den pozisyonları, bölüm ve deneyim şartlarını kontrol et",
+    "e-Devlet üzerinden Kariyer Kapısı'nda 2–25 Aralık arasında başvur",
+    "23 Ocak 2027 Ankara yazılı sınavına (Türkçe ve yabancı dil kompozisyon) hazırlan"
+   ],
+   "basTarih": "2026-12-02",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Diploma/mezuniyet belgesi",
+    "YDS veya eşdeğer dil belgesi",
+    "Deneyimi gösteren SGK hizmet dökümü / işveren belgesi"
+   ],
+   "boy": false,
+   "cvEslesme": "Pozisyon veri/proje odaklıysa veri analizi ve TÜBİTAK 2209-A proje deneyimi işe yarayabilir.",
+   "deneyimYil": 1,
+   "ehliyetB": false,
+   "eklenme": "2026-12-02T08:59:23+03:00",
+   "il": "Ankara",
+   "kadro": "Sözleşmeli alan uzmanı (4/B)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87143/yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-alan-uzmani-alacak.html",
+   "kontenjan": "En fazla 11",
+   "kontrol": [
+    "Pozisyon/bölüm tablosu (Tablo-1) görsel olduğu için okunamadı; YBS/İİBF kabulü belirsiz",
+    "Deneyim şartı var ama süresi Tablo-1'de; 1 yıl varsayılan olarak yazıldı",
+    "Yaş: 01.01.1991 ve sonrası doğumlu olmak"
+   ],
+   "kpssSart": "yok",
+   "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB)",
+   "kurumBilgi": "Yurt dışındaki vatandaşlar, soydaş ve akraba topluluklar ile uluslararası öğrencilere yönelik çalışmaları yürüten kamu kurumu.",
+   "minPuan": null,
+   "ozet": "YTB, KPSS şartı olmadan kendi yazılı ve sözlü sınavıyla en fazla 11 sözleşmeli alan uzmanı alıyor. Pozisyona göre mesleki deneyim ve en az B düzeyi yabancı dil isteniyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı sınav 23 Ocak 2027, Ankara (%60 Türkçe kompozisyon, %40 yabancı dil kompozisyonu, en az 70); ardından sözlü sınav (kontenjanın 4 katı, en az 70).",
+   "sonTarih": "2026-12-25",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": 35,
+   "ybs": "kontrol",
+   "ydsArti": "En az B düzeyi YDS veya eşdeğeri (dili resmi dil olan ülkede lisans/doktora da kabul); dil pozisyona göre Tablo-1'de",
+   "ydsMin": 80,
+   "id": "ytb-alan-uzmani"
   },
   {
    "aGrubu": false,
