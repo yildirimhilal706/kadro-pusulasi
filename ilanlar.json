@@ -325,7 +325,7 @@
    "kaynak": "https://www.isinolsa.com/adli-tip-kurumu-181-personel-alacak-22-il-icin-kontenjanlar-ve-basvuru-sartlari/",
    "kontenjan": "39 lisans büro personeli (toplam ilan 181 pozisyon)",
    "kontrol": [
-    "Haberlerde büro personeli bölümleri yalnızca İşletme, İktisat, Kamu Yönetimi ve Bilgi Belge Yönetimi olarak geçiyor; YBS'nin kabul edilip edilmediğini Resmi Gazete 33436 Ek-1 tablosundan kontrol et",
+    "Haberde büro personeli için 30 programlık liste var (İktisat, İşletme, Kamu Yönetimi, Ekonomi ve İdari Bilimler, Bilgi Belge Yönetimi vb.); YBS ve 'İktisadi ve İdari Bilimler' adıyla yok. Kesin karar için Resmi Gazete 33436 Ek-1 tablosuna bak",
     "Lisans Mühendis-Bilişim (4 kişi) pozisyonu mühendislik mezuniyeti istiyor olabilir; Ek-1'e bak"
    ],
    "kpssSart": "var",
@@ -342,7 +342,7 @@
    "sozlesme": "sozlesmeli",
    "tur": "kurum",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "atk-buro-2026"
   },
@@ -1559,6 +1559,55 @@
    "ybs": "iibf",
    "ydsMin": null,
    "id": "kdk-uzman-yrd"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilan metnindeki büro personeli bölüm tablosunu kontrol et",
+    "3–17 Aralık 23.59 arasında e-Devlet > Karayolları Genel Müdürlüğü - Kariyer Kapısı Kamu İşe Alım üzerinden başvur",
+    "'İşleminiz başarıyla gerçekleştirilmiştir' uyarısını gördüğünü doğrula",
+    "Son başvurudan sonraki 15 gün içinde asıl/yedek listeyi takip et"
+   ],
+   "basTarih": "2026-12-03",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "e-Devlet şifresi",
+    "Diploma/mezuniyet bilgisi",
+    "2026 KPSS P3 sonucu",
+    "Bilgisayar sertifikası veya bilgisayar dersi gösteren transkript"
+   ],
+   "boy": false,
+   "cvEslesme": "Excel ve veri tabanı becerin büro personelinin kayıt ve raporlama işlerinde işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-03T08:52:00+03:00",
+   "il": "Ankara (Genel Müdürlük, 3) · Antalya (13. Bölge Müdürlüğü, 1)",
+   "kadro": "Sözleşmeli büro personeli (lisans) · ayrıca mühendis ve inşaat teknikeri",
+   "kategori": [],
+   "kaynak": "https://www.isinolsa.com/kgm-70-kpss-ile-mulakatsiz-14-sozlesmeli-personel-alacak/",
+   "kontenjan": "4 lisans büro personeli (toplam ilan 14: 9 mühendis, 4 büro personeli, 1 tekniker)",
+   "kontrol": [
+    "Büro personeli bölüm listesinde YBS ve 'İktisadi ve İdari Bilimler' adıyla yok; yalnızca 'Ekonomi ve İdari Bilimler', İktisat, İşletme, İşletme Bilgi Yönetimi, Kamu Yönetimi vb. var. Resmi ilan tablosundan teyit et",
+    "MEB onaylı bilgisayar sertifikası veya transkriptte bilgisayar dersi isteniyor",
+    "Sınav yok; yerleştirme doğrudan KPSS P3 sıralamasıyla"
+   ],
+   "kpssSart": "var",
+   "kurum": "Karayolları Genel Müdürlüğü (KGM)",
+   "kurumBilgi": "Ulaştırma ve Altyapı Bakanlığına bağlı KGM, devlet yolları ve otoyolların yapım ve bakımından sorumludur. Büro personeli idari yazışma ve kayıt işlerinde çalışır.",
+   "minPuan": 70,
+   "ozet": "KGM, 4/B sözleşmeli 14 personel alıyor; 4'ü KPSS P3 en az 70 puanla lisans büro personeli (3 Ankara, 1 Antalya). Sözlü/yazılı sınav yok, yerleştirme KPSS puan sıralamasına göre yapılacak.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": true,
+   "sinav": "Sınav yok; 2026 KPSS P3 puan sıralamasıyla 14 asıl + 14 yedek belirlenir.",
+   "sonTarih": "2026-12-17",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "yok",
+   "ydsMin": null,
+   "id": "kgm-sozlesmeli-14"
   },
   {
    "aGrubu": true,
