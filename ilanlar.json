@@ -181,19 +181,18 @@
    "ehliyetB": true,
    "eklenme": "2026-11-23T18:32:00+03:00",
    "il": "Manisa Akhisar",
-   "kadro": "Memur",
+   "kadro": "Makine mühendisi (memur, TH 5)",
    "kategori": [],
    "kaynak": "https://ilan.memurlar.net/ilan/86788/akhisar-belediyesi-1-memur-alacak.html",
    "kontenjan": "1 kişi",
    "kontrol": [
-    "Öğrenim düzeyi, bölüm ve KPSS puan türü/taban puanı ilan görselinde; metinden okunamadı (P3 varsayıldı)",
-    "B sınıfı ehliyet şartı var"
+    "Kadro makine mühendisi, KPSS P3 ≥ 70 (isinolsa ve kpss.digital derlemeleri)"
    ],
    "kpssSart": "var",
    "kurum": "Akhisar Belediyesi",
    "kurumBilgi": "Manisa'nın en büyük ilçelerinden Akhisar'ın belediyesi.",
-   "minPuan": null,
-   "ozet": "Akhisar Belediyesi 657'ye tabi 1 memur alacak; başvurular 30 Kasım–11 Aralık arasında. Kadronun öğrenim ve bölüm şartı ilan görselinde, başvurmadan önce kontrol et.",
+   "minPuan": 70,
+   "ozet": "Akhisar Belediyesi 1 makine mühendisi (memur) alacak; başvurular 30 Kasım–11 Aralık arasında. Yalnızca makine mühendisliği mezunlarına açık.",
    "puanTurleri": [
     "P3"
    ],
@@ -203,7 +202,7 @@
    "sozlesme": "kadro",
    "tur": "belediye",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "akhisar-memur"
   },
@@ -273,20 +272,19 @@
    "ehliyetB": true,
    "eklenme": "2026-11-23T18:32:00+03:00",
    "il": "Samsun Asarcık",
-   "kadro": "Memur",
+   "kadro": "Mimar (memur, TH 6)",
    "kategori": [],
    "kaynak": "https://ilan.memurlar.net/ilan/86820/samsun-asarcik-belediyesi-1-memur-alacak.html",
    "kontenjan": "1 kişi",
    "kontrol": [
-    "Öğrenim düzeyi, bölüm ve KPSS puan türü/taban puanı ilan görselinde; metinden okunamadı (P3 varsayıldı)",
-    "B sınıfı ehliyet şartı var",
-    "kamuilantakvimi.com'da Asarcık Belediyesi personel ilanı için iptal duyurusu görüldü; başvurmadan önce belediyeden doğrula"
+    "Kadro mimar, KPSS P3 ≥ 70 (isinolsa derlemesi, 27 Kasım 2026)",
+    "kamuilantakvimi.com'da Asarcık Belediyesi personel ilanı için iptal duyurusu görüldü"
    ],
    "kpssSart": "var",
    "kurum": "Asarcık Belediyesi",
    "kurumBilgi": "Samsun'un küçük ilçelerinden Asarcık'ın belediyesi.",
-   "minPuan": null,
-   "ozet": "Asarcık Belediyesi 1 memur alacak; başvurular 1–3 Aralık arasında. Kadro şartları ilan görselinde, başvurmadan kontrol et.",
+   "minPuan": 70,
+   "ozet": "Asarcık Belediyesi 1 mimar (memur) alacak; başvurular 1–3 Aralık arasındaydı. Yalnızca mimarlık mezunlarına açık.",
    "puanTurleri": [
     "P3"
    ],
@@ -296,7 +294,7 @@
    "sozlesme": "kadro",
    "tur": "belediye",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "asarcik-memur"
   },
@@ -761,6 +759,57 @@
    "ybs": "yok",
    "ydsMin": null,
    "id": "elazig-ioi-sozlesmeli"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "İlan metnini Kamu İlan Portalı'ndan oku",
+    "Belgeleri hazırla",
+    "9–11 Aralık arasında Eleşkirt Belediyesi Yazı İşleri Müdürlüğü'ne şahsen başvur (boy-kilo ölçümü başvuruda)",
+    "16 Aralık'ta sınava çağrılanlar listesini kontrol et",
+    "21 Aralık'taki sözlü ve uygulamalı sınava katıl"
+   ],
+   "basTarih": "2026-12-09",
+   "basvuruUrl": "https://www.eleskirt.bel.tr",
+   "belgeler": [
+    "Başvuru formu",
+    "Diploma veya e-Devlet mezun belgesi",
+    "2026 KPSS (P3) sonuç belgesi",
+    "B sınıfı sürücü belgesi",
+    "Fotoğraf"
+   ],
+   "boy": true,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-04T09:30:00+03:00",
+   "il": "Ağrı",
+   "kadro": "İtfaiye eri (memur)",
+   "kategori": [],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/eleskirt-belediye-baskanligi-1-memur-alimi-20261209/",
+   "kontenjan": "1",
+   "kontrol": [
+    "Yalnızca erkek adaylar başvurabilir",
+    "En az 1,67 m boy; boy-kilo farkı en fazla 10 kg (başvuruda ölçülür)",
+    "Başvuru yalnızca şahsen, Eleşkirt Belediyesi Yazı İşleri Müdürlüğü'ne"
+   ],
+   "kpssSart": "var",
+   "kurum": "Eleşkirt Belediyesi",
+   "kurumBilgi": "Eleşkirt Belediyesi, Ağrı'nın Eleşkirt ilçesinin yerel yönetimidir.",
+   "minPuan": 70,
+   "ozet": "Eleşkirt Belediyesi bölüm şartı olmadan lisans mezunu 1 itfaiye eri alacak; KPSS P3 en az 70. Yalnızca erkek adaylara açık, boy ve fiziksel yeterlilik şartı var.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü (%40) ve uygulamalı (%60; araç kullanımı ve fiziksel dayanıklılık) sınav, 21 Aralık 2026, Eleşkirt Belediyesi binası. Kadronun 5 katı aday KPSS sırasına göre çağrılır.",
+   "sonTarih": "2026-12-11",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 30,
+   "ybs": "herhangi",
+   "ydsMin": null,
+   "id": "eleskirt-itfaiye"
   },
   {
    "aGrubu": false,
@@ -1894,19 +1943,19 @@
    "ehliyetB": true,
    "eklenme": "2026-11-23T18:32:00+03:00",
    "il": "Bolu Mudurnu",
-   "kadro": "Tam zamanlı sözleşmeli personel (5393 s. Kanun md. 49)",
+   "kadro": "Tam zamanlı sözleşmeli harita mühendisi (5393 s. Kanun md. 49)",
    "kategori": [],
    "kaynak": "https://ilan.memurlar.net/ilan/87022/bolu-mudurnu-belediyesi-1-sozlesmeli-personel-alacak.html",
    "kontenjan": "1 kişi",
    "kontrol": [
-    "Unvan, bölüm ve taban puan ilan görselinde; metinden okunamadı (lisans P3 olduğu ilan takvimi sitesinde yazıyor)",
+    "Kadro harita mühendisi (TH 5), KPSS P3 ≥ 75 (isinolsa derlemesi, 27 Kasım 2026)",
     "B sınıfı ehliyet şartı var"
    ],
    "kpssSart": "var",
    "kurum": "Mudurnu Belediyesi",
    "kurumBilgi": "Bolu'nun turistik ilçesi Mudurnu'nun belediyesi; sözleşmeli personel memur kadrosu değildir.",
-   "minPuan": null,
-   "ozet": "Mudurnu Belediyesi lisans mezunu 1 tam zamanlı sözleşmeli personel alacak; başvurular 14–25 Aralık arasında. Unvan ve bölüm şartı ilan görselinde, başvurmadan kontrol et.",
+   "minPuan": 75,
+   "ozet": "Mudurnu Belediyesi 1 tam zamanlı sözleşmeli harita mühendisi alacak; başvurular 14–25 Aralık arasında. Yalnızca harita mühendisliği mezunlarına açık, KPSS P3 en az 75.",
    "puanTurleri": [
     "P3"
    ],
@@ -1916,7 +1965,7 @@
    "sozlesme": "sozlesmeli",
    "tur": "belediye",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "mudurnu-sozlesmeli"
   },
@@ -2677,16 +2726,16 @@
    "kaynak": "https://ilan.memurlar.net/ilan/86899/tokat-tanoba-belediyesi-1-memur-alacak.html",
    "kontenjan": "1 kişi",
    "kontrol": [
-    "Öğrenim düzeyi, bölüm ve KPSS puan türü/taban puanı ilan görselinde; metinden okunamadı (P3 varsayıldı)",
+    "Kadro ön lisans düzeyinde (GİH 9), KPSS P93 ≥ 60 isteniyor; P3 puanı geçmez (isinolsa ve kpss.digital derlemeleri)",
     "B sınıfı ehliyet şartı var"
    ],
    "kpssSart": "var",
    "kurum": "Tanoba Belediyesi",
    "kurumBilgi": "Tokat Erbaa'ya bağlı bir belde belediyesi.",
-   "minPuan": null,
-   "ozet": "Tokat'taki Tanoba Belde Belediyesi 1 memur alacak; başvurular 16–18 Aralık arasında. Kadro şartları ilan görselinde, başvurmadan kontrol et.",
+   "minPuan": 60,
+   "ozet": "Tokat'taki Tanoba Belde Belediyesi ön lisans düzeyinde 1 memur alacak; başvurular 16–18 Aralık arasında. KPSS P93 en az 60 isteniyor, lisans P3 puanı kullanılamaz.",
    "puanTurleri": [
-    "P3"
+    "P93"
    ],
    "sertifika": false,
    "sinav": "Sözlü sınav 4 Ocak 2027 14.00, belediye binası; çağrı listesi 28 Aralık.",
@@ -2694,7 +2743,7 @@
    "sozlesme": "kadro",
    "tur": "belediye",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "tanoba-memur"
   },
