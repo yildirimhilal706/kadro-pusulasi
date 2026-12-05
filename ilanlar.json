@@ -253,6 +253,57 @@
   {
    "aGrubu": false,
    "adimlar": [
+    "ankaraka.org.tr'deki ilan metninden bölüm tablosunu ve puan şartını kontrol et",
+    "25 Aralık–11 Ocak arasında e-Devlet / Kariyer Kapısı üzerinden başvur",
+    "Sözlü sınava çağrı listesini ankaraka.org.tr ve Kariyer Kapısı'ndan takip et"
+   ],
+   "basTarih": "2026-12-25",
+   "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Özgeçmiş ve fotoğraf",
+    "Diploma / mezuniyet belgesi",
+    "KPSS sonuç belgesi",
+    "Adli sicil kaydı",
+    "Erkekler için askerlik durum belgesi",
+    "(Uzman için) YDS belgesi, istenirse"
+   ],
+   "boy": false,
+   "cvEslesme": "Veri analizi, Excel ve dashboard becerileri destek programlarının izleme-değerlendirme raporlamasında işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-05T08:57:00+03:00",
+   "il": "Ankara",
+   "kadro": "Uzman (1) · Destek personeli / büro görevlisi (1)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87170/ankara-kalkinma-ajansi-2-personel-alacak.html",
+   "kontenjan": "2",
+   "kontrol": [
+    "Bölüm tablosu ve KPSS puan türü/asgari puanı ilan görsellerinde; ankaraka.org.tr resmi ilanından kontrol et",
+    "Önceki (2025) ilanda uzman için P3 ≥80 + YDS 70, destek için P3 ≥70 isteniyordu",
+    "memurlar.net metninde son tarih '11 Ocak 2026' yazıyor (yazım hatası, 2027 olmalı)"
+   ],
+   "kpssSart": "var",
+   "kurum": "Ankara Kalkınma Ajansı",
+   "kurumBilgi": "Ankara Kalkınma Ajansı, Ankara'nın bölgesel kalkınma planlarını ve destek programlarını yürüten kamu tüzel kişiliğidir. Personel iş kanununa tabi, belirsiz süreli sözleşmeyle çalışır.",
+   "minPuan": null,
+   "ozet": "Ankara Kalkınma Ajansı Ankara'da çalışmak üzere 1 uzman ve 1 destek personeli (büro görevlisi) alacak. Başvurular 25 Aralık'ta açılıp 11 Ocak 2027'de kapanıyor; seçim KPSS sıralaması ve sözlü sınavla yapılıyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "KPSS sıralamasıyla kontenjanın 5 katı aday sözlü sınava çağrılır; kişilik envanteri testi uygulanabilir; başarı notu 70.",
+   "sonTarih": "2027-01-11",
+   "sozlesme": "is-sozlesmesi",
+   "tur": "ajans",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsArti": "Yabancı dil bilgisi sözlü sınavda değerlendirilir; önceki ilanda uzman için YDS 70 isteniyordu, bu ilanda kontrol et.",
+   "ydsMin": null,
+   "id": "ankaraka-uzman-destek-2027"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
     "memurlar.net sayfasındaki ilan görselinden ve belediye sitesinden kadro tablosunu (öğrenim, bölüm, puan türü) kontrol et",
     "Uygunsa 1–3 Aralık arasında e-posta, şahsen veya iadeli posta ile Yazı İşleri Müdürlüğüne başvur",
     "Sınava çağrı listesini belediye sitesinden takip et"
@@ -849,6 +900,52 @@
    "ybs": "herhangi",
    "ydsMin": null,
    "id": "eyyubiye-zabita"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilandaki tablodan öğrenim düzeyi ve puan şartını kontrol et",
+    "6–8 Ocak 2027 mesai saatlerinde belgelerle Gerede Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğü'ne şahsen başvur",
+    "11 Ocak'ta sınava çağrılanlar listesini kontrol et; sınav 15 Ocak 2027 09:30"
+   ],
+   "basTarih": "2027-01-06",
+   "basvuruUrl": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
+   "belgeler": [
+    "Kimlik fotokopisi",
+    "Diploma / mezuniyet belgesi (e-Devlet barkotlu olabilir)",
+    "B sınıfı sürücü belgesi",
+    "Doğrulama kodlu 2026 KPSS sonuç belgesi",
+    "2 biyometrik fotoğraf"
+   ],
+   "boy": true,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-05T08:57:00+03:00",
+   "il": "Bolu",
+   "kadro": "Zabıta memuru",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
+   "kontenjan": "1",
+   "kontrol": [
+    "Öğrenim düzeyi, bölüm ve KPSS puan türü/asgari puan ilan görselindeki tabloda; lisans mı ön lisans mı olduğu doğrulanmalı (2026 KPSS)",
+    "Boy: erkek 1,67 / kadın 1,60; boy-kilo farkı ±10 kg"
+   ],
+   "kpssSart": "var",
+   "kurum": "Gerede Belediyesi (Bolu)",
+   "kurumBilgi": "Gerede, Bolu'nun ilçe belediyesidir. Zabıta memuru 657 sayılı Kanuna tabi kadrolu memurdur.",
+   "minPuan": null,
+   "ozet": "Gerede Belediyesi 1 zabıta memuru alacak; başvurular 6–8 Ocak 2027 arasında yalnızca şahsen yapılıyor. 30 yaş sınırı, B ehliyet ve boy-kilo şartı var; öğrenim/puan tablosu görsel olduğundan kontrol gerekli.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Sözlü (Anayasa, Atatürk İlkeleri, 657, mahalli idare mevzuatı) + uygulamalı sınav; KPSS ile ortalama alınır. Kontenjanın 5 katı aday çağrılır.",
+   "sonTarih": "2027-01-08",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 30,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "gerede-zabita-2027"
   },
   {
    "aGrubu": false,
@@ -1824,6 +1921,57 @@
    "ybs": "yok",
    "ydsMin": null,
    "id": "ktb-uzman-yrd"
+  },
+  {
+   "aGrubu": true,
+   "adimlar": [
+    "kuzka.gov.tr'den Tablo 2 bölüm listesini kontrol et",
+    "24 Aralık–14 Ocak arasında e-Devlet / Kariyer Kapısı üzerinden başvur",
+    "20 Ocak 2027'de kuzka.gov.tr'de sözlü sınav listesini kontrol et"
+   ],
+   "basTarih": "2026-12-24",
+   "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Diploma / mezuniyet belgesi",
+    "KPSS sonuç belgesi",
+    "YDS/e-YDS sonuç belgesi",
+    "Başvuru formu ve ilanda istenen diğer belgeler"
+   ],
+   "boy": false,
+   "cvEslesme": "Veri analizi ve dashboard deneyimi bölgesel analiz ve proje izleme işlerinde işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-05T08:57:00+03:00",
+   "il": "Kastamonu / Çankırı / Sinop",
+   "kadro": "Uzman personel (İktisadi/idari grup 2 · mühendislik grubu 1 · şehir ve bölge planlama 1)",
+   "kategori": [],
+   "kaynak": "https://gazetememur.com/memurlar/kuzey-anadolu-kalkinma-ajansina-kpss-80-puanla-4-uzman-alinacak,Ft7f9BR7QkKFGeZQYPNvkA",
+   "kontenjan": "4",
+   "kontrol": [
+    "İktisadi/idari grup (2 kişi) A grubu puan istiyor: P12, P14, P19, P24, P29, P34, P39 ≥80",
+    "Mühendislik grubu P1/P2/P3 ≥80; YBS'nin hiçbir grupta adıyla geçip geçmediği Tablo 2'den kontrol edilmeli (görsel)",
+    "Tüm gruplarda YDS 70 şartı var"
+   ],
+   "kpssSart": "var",
+   "kurum": "Kuzey Anadolu Kalkınma Ajansı (KUZKA)",
+   "kurumBilgi": "KUZKA, Kastamonu-Çankırı-Sinop (TR82) bölgesinin kalkınma ajansıdır. Personel iş kanununa tabi, belirsiz süreli sözleşmeyle çalışır.",
+   "minPuan": 80,
+   "ozet": "KUZKA Kastamonu, Çankırı ve Sinop'ta çalışacak 4 uzman alacak. İktisadi grup A grubu puanı, diğer gruplar P1–P3'ten 80 ve tüm gruplar YDS 70 istiyor.",
+   "puanTurleri": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "KPSS sıralamasıyla kontenjanın 5 katı aday Kastamonu'da sözlü sınava çağrılır; başarı notu 70.",
+   "sonTarih": "2027-01-14",
+   "sozlesme": "is-sozlesmesi",
+   "tur": "ajans",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsArti": "YDS/e-YDS en az 70 (son 5 yıl); YÖKDİL kabul edilmiyor.",
+   "ydsMin": 70,
+   "id": "kuzka-uzman-2027"
   },
   {
    "aGrubu": false,
