@@ -685,6 +685,45 @@
   {
    "aGrubu": false,
    "adimlar": [
+    "4–13 Aralık arasında Kariyer Kapısı veya e-Devlet üzerinden tek pozisyona başvur"
+   ],
+   "basTarih": "2026-12-04",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr",
+   "belgeler": [
+    "Belgeler sonuç ilanında istenecek"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-06T08:55:00+03:00",
+   "il": "Çeşitli iller",
+   "kadro": "Sözleşmeli personel (4/B) · lisans: mühendis, avukat, biyolog, veteriner hekim",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
+   "kontenjan": "406 kişi (tüm öğrenim düzeyleri)",
+   "kontrol": [],
+   "kpssSart": "var",
+   "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü (Tarım ve Orman Bakanlığı)",
+   "kurumBilgi": "Tarım ve Orman Bakanlığına bağlı, milli parklar ve korunan alanlardan sorumlu genel müdürlük.",
+   "minPuan": 70,
+   "ozet": "406 sözleşmeli personel KPSS P3 (en az 70) sıralamasıyla sınavsız alınacak; lisans pozisyonları yalnızca mühendislik dalları, avukat, biyolog ve veteriner hekim. YBS ve İİBF bölümleri listede yok.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sınav yok; KPSS (B) puan sıralaması",
+   "sonTarih": "2026-12-13",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "yok",
+   "ydsMin": null,
+   "id": "dkmp-sozlesmeli-406"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
     "İlan metnini ve kadro tablosunu belediye sitesinden kontrol et",
     "2–4 Aralık arasında şahsen, posta veya e-posta ile başvur",
     "11 Aralık'ta sözlü sınava çağrılanlar listesini kontrol et",
@@ -2453,6 +2492,54 @@
    "id": "rekabet-uzman-yrd"
   },
   {
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilandaki tabloda pozisyon ve bölüm şartını kontrol et",
+    "25–27 Ocak 2027 arasında e-posta, şahsen veya taahhütlü postayla İnsan Kaynakları ve Eğitim Müdürlüğüne başvur",
+    "8 Şubat 2027'de sınava çağrılanlar listesini kontrol et",
+    "22 Şubat 2027 sözlü sınava gir"
+   ],
+   "basTarih": "2027-01-25",
+   "basvuruUrl": "https://www.safranbolu.bel.tr",
+   "belgeler": [
+    "Kimlik fotokopisi",
+    "Diploma/mezuniyet belgesi",
+    "B sınıfı sürücü belgesi",
+    "ÖSYM doğrulama kodlu KPSS sonuç belgesi",
+    "2 biyometrik fotoğraf"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-06T08:55:00+03:00",
+   "il": "Karabük Safranbolu",
+   "kadro": "Tam zamanlı sözleşmeli personel (5393 s. Kanun md. 49)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87173/safranbolu-belediyesi-1-sozlesmeli-alacak.html",
+   "kontenjan": "1 kişi",
+   "kontrol": [
+    "Pozisyon unvanı, öğrenim düzeyi, bölüm ve puan türü ilandaki görsel tabloda; lisans pozisyonu olup olmadığını ve bölüm şartını resmi ilandan kontrol et"
+   ],
+   "kpssSart": "var",
+   "kurum": "Safranbolu Belediyesi (Karabük)",
+   "kurumBilgi": "Karabük'ün Safranbolu ilçe belediyesi; başvurular Belediye İş Merkezi Kat 6'daki İnsan Kaynakları ve Eğitim Müdürlüğüne yapılır.",
+   "minPuan": null,
+   "ozet": "Safranbolu Belediyesi 1 tam zamanlı sözleşmeli personel alacak; adaylar 2026 KPSS (B) puanına göre sıralanıp 5 katı sözlü sınava çağrılacak. En az B sınıfı ehliyet isteniyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü sınav, 22 Şubat 2027 09:30 (Anayasa, Atatürk İlkeleri, 657, mahalli idare mevzuatı, alan bilgisi); başarı puanı = sözlü ve KPSS ortalaması",
+   "sonTarih": "2027-01-27",
+   "sozlesme": "sozlesmeli",
+   "tur": "belediye",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "safranbolu-sozlesmeli-2027"
+  },
+  {
    "aGrubu": true,
    "adimlar": [
     "Resmi ilanı Sağlık Bakanlığı Teftiş Kurulu sitesinden oku",
@@ -3301,6 +3388,54 @@
    "ybs": "yok",
    "ydsMin": 70,
    "id": "zafer-uzman"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "Resmi ilandaki tabloda öğrenim/bölüm ve asgari puanı kontrol et",
+    "11–13 Ocak 2027 mesai saatlerinde Yazı İşleri Müdürlüğüne şahsen başvur (boy-kilo ölçümü başvuruda yapılır)",
+    "20 Ocak 2027'de sınava çağrılanlar listesini zeytinburnu.istanbul'da kontrol et",
+    "1 Şubat 2027 sözlü ve uygulamalı sınava gir"
+   ],
+   "basTarih": "2027-01-11",
+   "basvuruUrl": "https://www.zeytinburnu.istanbul",
+   "belgeler": [
+    "Kimlik fotokopisi",
+    "Diploma/mezuniyet belgesi (e-Devlet barkodlu olabilir)",
+    "B sınıfı sürücü belgesi",
+    "ÖSYM doğrulama kodlu KPSS sonuç belgesi",
+    "2 biyometrik fotoğraf"
+   ],
+   "boy": true,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-06T08:55:00+03:00",
+   "il": "İstanbul Zeytinburnu",
+   "kadro": "Zabıta memuru",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html",
+   "kontenjan": "30 kişi",
+   "kontrol": [
+    "Öğrenim düzeyi, kabul edilen bölümler, puan türü ve asgari puan ilandaki görsel tabloda; lisans kadrosu olup olmadığını ve YBS/İİBF kabulünü resmi ilandan kontrol et"
+   ],
+   "kpssSart": "var",
+   "kurum": "Zeytinburnu Belediyesi (İstanbul)",
+   "kurumBilgi": "İstanbul'un merkezi ilçe belediyelerinden; başvurular Beştelsiz Mah. Belediye Cad. No:5'teki Yazı İşleri Müdürlüğüne şahsen yapılır.",
+   "minPuan": null,
+   "ozet": "657 sayılı Kanun'a tabi 30 kadrolu zabıta memuru alınacak; KPSS (B) puanına göre kadro sayısının 5 katı aday sınava çağrılacak. Sınav tarihinde 30 yaşını doldurmamış olmak, erkekte 1,67 m, kadında 1,60 m boy ve B sınıfı ehliyet şart.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü (Anayasa, Atatürk İlkeleri, 657, mahalli idareler mevzuatı) + uygulamalı (mesleki bilgi ve sportif dayanıklılık), 1 Şubat 2027; başarı puanı = sınav ve KPSS ortalaması",
+   "sonTarih": "2027-01-13",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 30,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "zeytinburnu-zabita-2027"
   }
  ]
 }
