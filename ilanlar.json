@@ -3108,6 +3108,56 @@
    "id": "tga-13"
   },
   {
+   "aGrubu": true,
+   "adimlar": [
+    "Bakanlık sitesinden ilan metni ve nitelik tablosunu indir, bölümünün listede olup olmadığına bak",
+    "Örnek özgeçmişi doldur",
+    "14–31 Aralık arasında isealimkariyerkapisi.cbiko.gov.tr üzerinden e-Devlet ile başvur",
+    "Yazılı sınav 21 Şubat 2027 Ankara"
+   ],
+   "basTarih": "2026-12-14",
+   "basvuruUrl": "https://isealimkariyerkapisi.cbiko.gov.tr",
+   "belgeler": [
+    "Doldurulmuş örnek özgeçmiş",
+    "KPSS sonuç belgesi",
+    "YDS/e-YDS veya eşdeğer belge",
+    "Diploma/mezuniyet belgesi"
+   ],
+   "boy": false,
+   "cvEslesme": "Veri analizi ve Excel/Python becerisi politika ve istatistik raporlamasında işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-07T09:15:00+03:00",
+   "il": "Ankara",
+   "kadro": "Tarım ve orman uzman yardımcısı",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://ilan.memurlar.net/ilan/87176/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak.html",
+   "kontenjan": "24",
+   "kontrol": [
+    "Nitelik tablosu (bölüm bazında KPSS puan türü ve kontenjan) ilan sayfasında görülemedi; YBS/İİBF kabulünü resmi ilandan kontrol et",
+    "KPSS puan türü bölüme göre nitelik tablosunda belirleniyor (genelde A grubu)",
+    "YDS en az D (60) şartı var"
+   ],
+   "kpssSart": "var",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "kurumBilgi": "Tarım, gıda, orman ve su politikalarından sorumlu bakanlık. Uzman yardımcıları 3 yıl sonra tez ve yeterlik sınavıyla uzman olur.",
+   "minPuan": 70,
+   "ozet": "Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak; başvuru 14–31 Aralık 2026 Kariyer Kapısı üzerinden. Bölümüne ait KPSS puan türünden en az 70, YDS en az D ve 35 yaş sınırı aranıyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı (test, 21 Şubat 2027, Ankara; kontenjanın 10 katı çağrılır) + sözlü (yazılıyı geçenlerden 4 katı); başarı notu 70, nihai puan ikisinin ortalaması.",
+   "sonTarih": "2026-12-31",
+   "sozlesme": "kadro",
+   "tur": "merkezi",
+   "yasUst": 35,
+   "ybs": "kontrol",
+   "ydsArti": "İngilizce, Rusça veya Çince YDS/e-YDS en az (D) düzeyi, son 5 yıl içinde",
+   "ydsMin": 60,
+   "id": "tob-uzman-yrd"
+  },
+  {
    "aGrubu": false,
    "basTarih": "2026-10-15",
    "boy": false,
