@@ -209,6 +209,48 @@
   {
    "aGrubu": false,
    "adimlar": [
+    "İlan tablosunda lisans/YBS/İİBF/herhangi bölüm kadrosu olup olmadığını kontrol et",
+    "8–22 Aralık 2026 (13:00) arasında kariyerkapisi.gov.tr/isealim üzerinden başvur"
+   ],
+   "basTarih": "2026-12-08",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "e-Devlet'ten çekilen mezuniyet ve KPSS bilgileri"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "Antalya",
+   "kadro": "Sözleşmeli personel (4/B; lisans, ön lisans, ortaöğretim)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
+   "kontenjan": "23",
+   "kontrol": [
+    "Kadro tablosu ve taban puanlar görsel olduğundan okunamadı; lisans kadrosu ve bölüm şartını personel.alanya.edu.tr ilanından teyit et"
+   ],
+   "kpssSart": "var",
+   "kurum": "Alanya Alaaddin Keykubat Üniversitesi (ALKÜ)",
+   "kurumBilgi": "Alanya Alaaddin Keykubat Üniversitesi, Antalya'nın Alanya ilçesinde devlet üniversitesidir.",
+   "minPuan": null,
+   "ozet": "ALKÜ 2026 KPSS (B) ile 23 sözleşmeli personel alacak; lisans kadroları P3 ile sıralanıyor. Kadro ve bölüm tablosu görsel olduğundan uygunluk teyit edilmeli.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sınav yok; KPSS P3 sıralaması.",
+   "sonTarih": "2026-12-22",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "alku-sozlesmeli-23"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
     "Kariyer Kapısı'nda Anadolu Üniversitesi ilanını aç, unvan ve bölüm şartını oku",
     "Uygunsa 30 Kasım'a kadar e-Devlet/Kariyer Kapısı üzerinden başvur"
    ],
@@ -583,6 +625,100 @@
    "ybs": "yok",
    "ydsMin": null,
    "id": "bergama-memur"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "İlan metnini oku",
+    "21–23 Aralık 2026 arasında belediyeye başvur"
+   ],
+   "basTarih": "2026-12-21",
+   "basvuruUrl": "https://kpss.digital/kadro-bulucu/ilan/bozkoy-belediye-baskanligi-1-itfaiye-eri-alimi-20261221/",
+   "belgeler": [
+    "Diploma",
+    "KPSS sonuç belgesi",
+    "Kimlik fotokopisi"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "Niğde",
+   "kadro": "İtfaiye eri (memur)",
+   "kategori": [],
+   "kaynak": "https://www.isinolsa.com/?p=76027",
+   "kontenjan": "1",
+   "kontrol": [
+    "Bölüm şartı: egzersiz ve spor bilimleri, spor yöneticiliği, antrenörlük; YBS yok",
+    "İtfaiye eri ilanlarında genelde boy, yaş ve ehliyet şartı bulunur; ilan metninden teyit et"
+   ],
+   "kpssSart": "var",
+   "kurum": "Bozköy Belediyesi (Niğde)",
+   "kurumBilgi": "Bozköy, Niğde'ye bağlı bir belde belediyesidir.",
+   "minPuan": 65,
+   "ozet": "Bozköy Belediyesi lisans mezunu 1 itfaiye eri alacak. Başvuru için KPSS P3'ten en az 65 ve spor bilimleri alanında lisans gerekiyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü/uygulamalı sınav; ayrıntılar ilan metninde.",
+   "sonTarih": "2026-12-23",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": null,
+   "ybs": "yok",
+   "ydsMin": null,
+   "id": "bozkoy-itfaiye-2026"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "İlan tablosundan eğitim düzeyi ve puan şartını kontrol et",
+    "18–20 Ocak 2027 mesai saatlerinde Yazı İşleri Müdürlüğü'ne (Çiftlik/Niğde) şahsen başvur",
+    "26.01.2027'de sınava çağrı listesini kontrol et",
+    "04.02.2027'deki sözlü ve uygulamalı sınava gir"
+   ],
+   "basTarih": "2027-01-18",
+   "basvuruUrl": "https://ilan.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
+   "belgeler": [
+    "Kimlik fotokopisi",
+    "Diploma",
+    "Ehliyet fotokopisi",
+    "Doğrulama kodlu KPSS sonuç belgesi",
+    "2 biyometrik fotoğraf"
+   ],
+   "boy": true,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": true,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "Niğde",
+   "kadro": "Zabıta memuru",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
+   "kontenjan": "1",
+   "kontrol": [
+    "Eğitim düzeyi, bölüm, KPSS puan türü ve taban puan tablo görselinde; okunamadı, ilan metninden teyit et",
+    "Sınav tarihinde 30 yaşını doldurmamış olmak",
+    "Boy: erkek 1,67 m, kadın 1,60 m; kilo farkı en fazla 10 kg",
+    "En az B sınıfı ehliyet"
+   ],
+   "kpssSart": "var",
+   "kurum": "Bozköy Belediyesi (Niğde)",
+   "kurumBilgi": "Bozköy, Niğde'nin Çiftlik ilçesine bağlı bir belde belediyesidir.",
+   "minPuan": null,
+   "ozet": "Bozköy Belediyesi 1 zabıta memuru alacak; başvurular 18–20 Ocak 2027'de şahsen yapılacak. Eğitim ve puan şartı tablo görselinde olduğundan teyit gerekiyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Sözlü ve uygulamalı sınav 04.02.2027 10:00; kadronun 5 katı aday çağrılır; başarı puanı sınav ve KPSS ortalaması.",
+   "sonTarih": "2027-01-20",
+   "sozlesme": "kadro",
+   "tur": "belediye",
+   "yasUst": 30,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "bozkoy-zabita-2027"
   },
   {
    "aGrubu": false,
@@ -1581,6 +1717,51 @@
   },
   {
    "aGrubu": false,
+   "adimlar": [
+    "İlan tablosunda lisans/YBS/İİBF/herhangi bölüm kadrosu olup olmadığını kontrol et",
+    "5–22 Aralık 2026 (13:00) arasında kariyerkapisi.gov.tr/isealim üzerinden başvur",
+    "Aday Başvuru Bilgileri formunu 25.12.2026'ya kadar şahsen teslim et"
+   ],
+   "basTarih": "2026-12-05",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Aday Başvuru Bilgileri formu",
+    "e-Devlet'ten çekilen mezuniyet ve KPSS bilgileri"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "İstanbul",
+   "kadro": "Sözleşmeli personel (4/B; lisans, ön lisans, ortaöğretim)",
+   "kategori": [],
+   "kaynak": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
+   "kontenjan": "59",
+   "kontrol": [
+    "Kadro tablosu görsel olduğundan unvan, bölüm ve taban puan okunamadı; lisans kadrolarının çoğu sağlık olabilir, ilan tablosundan teyit et",
+    "Online başvuru sonrası 'Aday Başvuru Bilgileri' formu 25.12.2026 17:00'ye kadar Avcılar'daki Personel Daire Başkanlığı'na şahsen teslim edilmeli"
+   ],
+   "kpssSart": "var",
+   "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
+   "kurumBilgi": "İstanbul Üniversitesi-Cerrahpaşa, İstanbul'da devlet üniversitesidir; ağırlıklı olarak sağlık ve mühendislik fakülteleri vardır.",
+   "minPuan": null,
+   "ozet": "İÜ-Cerrahpaşa 2026 KPSS (B) ile 59 sözleşmeli personel alacak; lisans kadroları P3 ile sıralanıyor. Kadro ve bölüm tablosu görsel olduğundan uygunluk teyit edilmeli.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sınav yok; KPSS P3 sıralaması.",
+   "sonTarih": "2026-12-22",
+   "sozlesme": "sozlesmeli",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "kontrol",
+   "ydsMin": null,
+   "id": "iuc-sozlesmeli-59"
+  },
+  {
+   "aGrubu": false,
    "basTarih": "2026-11-30",
    "boy": true,
    "deneyimYil": 0,
@@ -1744,6 +1925,53 @@
    "ybs": "iibf",
    "ydsMin": null,
    "id": "kdk-uzman-yrd"
+  },
+  {
+   "aGrubu": true,
+   "adimlar": [
+    "7–18 Aralık 2026 arasında kariyerkapisi.gov.tr/isealim üzerinden e-Devlet ile başvur",
+    "'İşleminiz başarıyla gerçekleştirilmiştir' ibaresini kontrol et",
+    "19.01.2027'deki sözlü sınava çağrılıp çağrılmadığını kgm.gov.tr'den takip et"
+   ],
+   "basTarih": "2026-12-07",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Vesikalık fotoğraf",
+    "El yazısıyla özgeçmiş (taranmış)",
+    "Varsa denklik belgesi"
+   ],
+   "boy": false,
+   "cvEslesme": "Veri analizi ve Excel becerisi ihale ve harcama denetiminde işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "Ankara",
+   "kadro": "Müfettiş yardımcısı (1 inşaat mühendisi · 1 hukuk/iktisat/siyasal/işletme/İİBF)",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://ilan.memurlar.net/ilan/87175/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak.html",
+   "kontenjan": "2",
+   "kontrol": [
+    "İİBF grubu için 2025 veya 2026 KPSS A grubu P48'den en az 80 isteniyor; adayın A grubu puanı yok",
+    "YDS/e-YDS İngilizce en az 60 (D) gerekiyor; adayın YDS'si yok",
+    "İİBF grubunda yalnızca 1 kontenjan var; YBS adı ayrıca geçmiyor"
+   ],
+   "kpssSart": "var",
+   "kurum": "Karayolları Genel Müdürlüğü (KGM) · Teftiş Kurulu Başkanlığı",
+   "kurumBilgi": "Karayolları Genel Müdürlüğü, devlet ve il yollarının yapım ve bakımından sorumlu kuruluştur. Müfettişler kurumun birim ve işlemlerini denetler.",
+   "minPuan": 80,
+   "ozet": "KGM, Teftiş Kurulu için biri İİBF grubundan olmak üzere 2 müfettiş yardımcısını yalnızca sözlü sınavla alacak. KPSS A grubu P48'den en az 80 ve YDS'den en az 60 gerekiyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yalnızca sözlü sınav: 19.01.2027, KGM Toplantı Salonu (Çankaya/Ankara); kadronun 5 katı aday çağrılır, başarı notu en az 65; sonuç KPSS ve sözlü ortalaması.",
+   "sonTarih": "2026-12-18",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": 35,
+   "ybs": "iibf",
+   "ydsMin": 60,
+   "id": "kgm-mufettis-yrd-2026"
   },
   {
    "aGrubu": false,
@@ -3031,6 +3259,58 @@
    "ydsArti": "YDS veya eşdeğeri İngilizce belgesi zorunlu; dil puanı sıralamada %30 ağırlıklı",
    "ydsMin": null,
    "id": "tau-bilisim"
+  },
+  {
+   "aGrubu": true,
+   "adimlar": [
+    "Başvuru formunu tcdd.gov.tr/duyurular adresinden indir",
+    "Belgelerle birlikte 08.01.2027 mesai bitimine kadar şahsen veya postayla Teftiş Kurulu Başkanlığı'na teslim et",
+    "12.01.2027'de aday listesini kontrol et",
+    "24.01.2027'deki yazılı sınava gir"
+   ],
+   "basTarih": "2026-12-08",
+   "basvuruUrl": "https://www.tcdd.gov.tr/duyurular",
+   "belgeler": [
+    "Başvuru formu",
+    "Kimlik fotokopisi",
+    "KPSS sonuç belgesi (aslı veya onaylı)",
+    "Diploma (aslı veya onaylı)",
+    "2 adet 4,5x6 fotoğraf"
+   ],
+   "boy": false,
+   "cvEslesme": "Excel ve veri analizi becerisi mali kayıtları incelemede işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-08T12:00:00+03:00",
+   "il": "Ankara",
+   "kadro": "Müfettiş yardımcısı",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://ilan.memurlar.net/ilan/87193/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak.html",
+   "kontenjan": "3",
+   "kontrol": [
+    "2025 veya 2026 KPSS A grubu P48'den en az 70 isteniyor; adayın A grubu puanı yok",
+    "Kabul listesinde hukuk, siyasal bilgiler, iktisat, işletme ve iktisadi ve idari bilimler fakülteleri var; YBS adı ayrıca geçmiyor",
+    "Başvuru ilanın yayımını izleyen gün başlıyor; kesin başlangıç tarihi metinde yok",
+    "01.01.2027 itibarıyla 35 yaşını doldurmamış olmak; sınava en fazla 2. kez girilebilir",
+    "KPSS sıralamasına göre ilk 60 aday yazılı sınava çağrılır"
+   ],
+   "kpssSart": "var",
+   "kurum": "TCDD İşletmesi Genel Müdürlüğü · Teftiş Kurulu Başkanlığı",
+   "kurumBilgi": "TCDD İşletmesi, Türkiye'de demiryolu altyapısını işleten kamu kuruluşudur. Müfettişler kurumun birim ve işlemlerini denetler.",
+   "minPuan": 70,
+   "ozet": "TCDD İşletmesi Teftiş Kurulu için 3 müfettiş yardımcısını yazılı ve sözlü sınavla alacak. KPSS A grubu P48'den en az 70 ve hukuk, siyasal bilgiler, iktisat, işletme veya İİBF mezuniyeti gerekiyor.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı sınav 24.01.2027 10:00, TCDD Genel Müdürlüğü (Ankara): hukuk, iktisat, maliye, muhasebe ve yabancı dil; her gruptan en az 60, ortalama en az 65. Ardından sözlü sınav (en az 65).",
+   "sonTarih": "2027-01-08",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": 35,
+   "ybs": "iibf",
+   "ydsMin": null,
+   "id": "tcdd-mufettis-yrd-2027"
   },
   {
    "aGrubu": false,
