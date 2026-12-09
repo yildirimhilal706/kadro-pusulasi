@@ -209,8 +209,8 @@
   {
    "aGrubu": false,
    "adimlar": [
-    "İlan tablosunda lisans/YBS/İİBF/herhangi bölüm kadrosu olup olmadığını kontrol et",
-    "8–22 Aralık 2026 (13:00) arasında kariyerkapisi.gov.tr/isealim üzerinden başvur"
+    "Bölüm listesini (Kamu Yön., Uİ, İktisat, İşletme, Maliye, ÇEEİ, Siyaset Bilimi) diplomanla karşılaştır",
+    "8–22 Aralık 2026 (13:00) arasında kariyerkapisi.gov.tr/isealim üzerinden tek koda başvur"
    ],
    "basTarih": "2026-12-08",
    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
@@ -223,18 +223,19 @@
    "ehliyetB": false,
    "eklenme": "2026-12-08T12:00:00+03:00",
    "il": "Antalya",
-   "kadro": "Sözleşmeli personel (4/B; lisans, ön lisans, ortaöğretim)",
+   "kadro": "Sözleşmeli personel (4/B) · lisans: büro personeli (6), psikolog (1), makine mühendisi (1)",
    "kategori": [],
-   "kaynak": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.isinolsa.com/alanya-alaaddin-keykubat-universitesi-23-personel-alacak-en-az-60-kpss-puaniyla-mulakatsiz/",
    "kontenjan": "23",
    "kontrol": [
-    "Kadro tablosu ve taban puanlar görsel olduğundan okunamadı; lisans kadrosu ve bölüm şartını personel.alanya.edu.tr ilanından teyit et"
+    "Büro personeli (BR01 5 kişi, BR02 Akseki MYO 1 kişi) yalnızca Kamu Yönetimi, Uluslararası İlişkiler, İktisat, İşletme, Maliye, ÇEEİ, Siyaset Bilimi ve Kamu Yönetimi mezunlarına açık; YBS listede yok",
+    "Büro personeli için KPSS P3 en az 60; psikolog ve mühendis için P3 en az 70"
    ],
    "kpssSart": "var",
    "kurum": "Alanya Alaaddin Keykubat Üniversitesi (ALKÜ)",
    "kurumBilgi": "Alanya Alaaddin Keykubat Üniversitesi, Antalya'nın Alanya ilçesinde devlet üniversitesidir.",
-   "minPuan": null,
-   "ozet": "ALKÜ 2026 KPSS (B) ile 23 sözleşmeli personel alacak; lisans kadroları P3 ile sıralanıyor. Kadro ve bölüm tablosu görsel olduğundan uygunluk teyit edilmeli.",
+   "minPuan": 60,
+   "ozet": "ALKÜ 2026 KPSS (B) P3 ile 23 sözleşmeli personel alacak; lisans kadroları 6 büro personeli, 1 psikolog ve 1 makine mühendisi. Büro kadroları belirli İİBF bölümlerine açık ancak Yönetim Bilişim Sistemleri listede yok.",
    "puanTurleri": [
     "P3"
    ],
@@ -244,7 +245,7 @@
    "sozlesme": "sozlesmeli",
    "tur": "kurum",
    "yasUst": null,
-   "ybs": "kontrol",
+   "ybs": "yok",
    "ydsMin": null,
    "id": "alku-sozlesmeli-23"
   },
@@ -1734,19 +1735,19 @@
    "ehliyetB": false,
    "eklenme": "2026-12-08T12:00:00+03:00",
    "il": "İstanbul",
-   "kadro": "Sözleşmeli personel (4/B; lisans, ön lisans, ortaöğretim)",
+   "kadro": "Sözleşmeli personel (4/B) · lisans: yalnızca hemşire (56); ayrıca ortaöğretim teknisyen ve destek personeli",
    "kategori": [],
-   "kaynak": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.isinolsa.com/iu-cerrahpasa-59-sozlesmeli-personel-alacak/",
    "kontenjan": "59",
    "kontrol": [
-    "Kadro tablosu görsel olduğundan unvan, bölüm ve taban puan okunamadı; lisans kadrolarının çoğu sağlık olabilir, ilan tablosundan teyit et",
+    "Lisans düzeyindeki tek kadro hemşire (56 kişi, Hemşirelik lisansı, P3 en az 70, 35 yaş sınırı); büro/memur/bilişim kadrosu yok",
     "Online başvuru sonrası 'Aday Başvuru Bilgileri' formu 25.12.2026 17:00'ye kadar Avcılar'daki Personel Daire Başkanlığı'na şahsen teslim edilmeli"
    ],
    "kpssSart": "var",
    "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
    "kurumBilgi": "İstanbul Üniversitesi-Cerrahpaşa, İstanbul'da devlet üniversitesidir; ağırlıklı olarak sağlık ve mühendislik fakülteleri vardır.",
-   "minPuan": null,
-   "ozet": "İÜ-Cerrahpaşa 2026 KPSS (B) ile 59 sözleşmeli personel alacak; lisans kadroları P3 ile sıralanıyor. Kadro ve bölüm tablosu görsel olduğundan uygunluk teyit edilmeli.",
+   "minPuan": 70,
+   "ozet": "İÜ-Cerrahpaşa 2026 KPSS (B) ile 59 sözleşmeli personel alacak; lisans düzeyindeki tek kadro 56 hemşire. YBS/İİBF mezunlarına uygun kadro yok.",
    "puanTurleri": [
     "P3"
    ],
@@ -1755,8 +1756,8 @@
    "sonTarih": "2026-12-22",
    "sozlesme": "sozlesmeli",
    "tur": "kurum",
-   "yasUst": null,
-   "ybs": "kontrol",
+   "yasUst": 35,
+   "ybs": "yok",
    "ydsMin": null,
    "id": "iuc-sozlesmeli-59"
   },
@@ -3436,6 +3437,54 @@
    "ydsArti": "İngilizce, Rusça veya Çince YDS/e-YDS en az (D) düzeyi, son 5 yıl içinde",
    "ydsMin": 60,
    "id": "tob-uzman-yrd"
+  },
+  {
+   "aGrubu": false,
+   "adimlar": [
+    "Doktora / tezli YL + 5 yıl deneyim ve YDS C şartını karşıladığını kontrol et",
+    "4–14 Aralık 2026 23.59'a kadar e-Devlet Kariyer Kapısı üzerinden tek koda başvur",
+    "25 Aralık 2026'da sınava çağrılanlar listesini takip et"
+   ],
+   "basTarih": "2026-12-04",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Diploma / lisansüstü belgeleri (PDF)",
+    "YDS sonuç belgesi",
+    "Deneyim belgeleri (SGK hizmet dökümü)",
+    "Özgeçmiş"
+   ],
+   "boy": false,
+   "cvEslesme": "",
+   "deneyimYil": 5,
+   "ehliyetB": false,
+   "eklenme": "2026-12-09T09:00:00+03:00",
+   "il": "Ankara / İstanbul",
+   "kadro": "TÜBA uzmanı (TU1A sosyal/beşeri bilimler 2 · TU2A iktisat/işletme/finans 1 · TU3A İstanbul 2)",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://www.isinolsa.com/tuba-kpss-sartsiz-5-uzman-alacak/",
+   "kontenjan": "5",
+   "kontrol": [
+    "Lisans yetmez: ilgili alanda doktora VEYA tezli yüksek lisans + en az 5 yıl deneyim şartı var",
+    "YDS İngilizce en az C (70) şartı var"
+   ],
+   "kpssSart": "yok",
+   "kurum": "Türkiye Bilimler Akademisi (TÜBA)",
+   "kurumBilgi": "Türkiye Bilimler Akademisi, bilimsel çalışmaları destekleyen ve bilim politikalarına katkı veren, Ankara merkezli kamu tüzel kişiliğine sahip bir akademidir.",
+   "minPuan": null,
+   "ozet": "TÜBA, KPSS şartı aramadan 5 uzman alacak; adayların doktora ya da tezli yüksek lisans + 5 yıl deneyim sahibi olması ve YDS'den en az C alması gerekiyor. Ön değerlendirme lisans ortalaması, yabancı dil ve deneyime göre yapılıp kadronun 4 katı aday sınava çağrılacak.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Ön değerlendirme (lisans ortalaması %25, yabancı dil %30, deneyim %45) sonrası yazılı ve/veya sözlü sınav; 70 ve altı başarısız.",
+   "sonTarih": "2026-12-14",
+   "sozlesme": "is-sozlesmesi",
+   "tur": "kurum",
+   "yasUst": 40,
+   "ybs": "yok",
+   "ydsArti": "YDS İngilizce en az C (son 5 yıl; YÖKDİL kabul edilmiyor)",
+   "ydsMin": 70,
+   "id": "tuba-uzman-2026"
   },
   {
    "aGrubu": false,
