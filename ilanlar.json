@@ -2482,6 +2482,56 @@
    "id": "ndk-bilisim"
   },
   {
+   "aGrubu": false,
+   "adimlar": [
+    "Ek-1 özgeçmiş formunu doldur",
+    "21 Aralık 14:00 – 31 Aralık 2026 23:59 arasında e-Devlet 'Nükleer Düzenleme Kurumu - Kariyer Kapısı Kamu İşe Alım' veya kariyerkapisi.gov.tr üzerinden başvur",
+    "Sınava çağrılanlar listesini NDK sitesi ve Kariyer Kapısı'nda takip et (ilk 28 aday)",
+    "25–29 Ocak 2027 sözlü sınavına Ankara'da gir"
+   ],
+   "basTarih": "2026-12-21",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "Ek-1 özgeçmiş formu",
+    "Yurt dışı/denk diploma varsa denklik belgesi",
+    "e-Devlet'ten çekilen mezuniyet ve KPSS bilgileri"
+   ],
+   "boy": false,
+   "cvEslesme": "Excel, SQL ve veri tabanı tasarımı becerileri veri hazırlama ve kontrol işlerinde doğrudan kullanılır.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-10T09:30:00+03:00",
+   "il": "Ankara",
+   "kadro": "Veri hazırlama ve kontrol işletmeni (VHKİ, merkez teşkilatı, giriş sınavlı)",
+   "kategori": [
+    "bilisim"
+   ],
+   "kaynak": "https://www.isinolsa.com/nukleer-duzenleme-kurumu-7-vhki-alacak-10-fakultenin-mezunlari-basvurabilecek/",
+   "kontenjan": "7 (+4 yedek)",
+   "kontrol": [
+    "Kabul edilen 10 fakülte arasında İktisadi ve İdari Bilimler, İşletme, İktisadi İdari ve Sosyal Bilimler ile İşletme ve Yönetim Bilimleri fakülteleri var; resmi ilan metnindeki tabloyu diplomanla karşılaştır",
+    "KPSS P3 en az 80 isteniyor; P3 75,34 bu eşiğin altında",
+    "KPSS puanıyla daha önce B grubu kadroya merkezi yerleştirme yapılmış olanlar başvuramaz"
+   ],
+   "kpssSart": "var",
+   "kurum": "Nükleer Düzenleme Kurumu (NDK)",
+   "kurumBilgi": "Nükleer Düzenleme Kurumu, nükleer güvenlik ve radyasyon güvenliğini düzenleyip denetleyen, Ankara merkezli bağımsız kamu kurumudur.",
+   "minPuan": 80,
+   "ozet": "NDK, 2026 KPSS P3 en az 80 puanı olan lisans mezunları arasından sözlü sınavla 7 veri hazırlama ve kontrol işletmeni alacak. İİBF ve İİSBF dahil 10 fakültenin mezunları başvurabiliyor.",
+   "puanTurleri": [
+    "P3"
+   ],
+   "sertifika": false,
+   "sinav": "Sözlü sınav, 25–29 Ocak 2027, NDK Ankara: alan bilgisi 30, genel yetenek/kültür 30, dört kişisel kriter 40 puan. Başarı puanı (KPSS ile sınav ortalaması) en az 70.",
+   "sonTarih": "2026-12-31",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": null,
+   "ybs": "iibf",
+   "ydsMin": null,
+   "id": "ndk-vhki-2026"
+  },
+  {
    "aGrubu": true,
    "basTarih": "2026-10-26",
    "basvuruUrl": "https://www.kariyerkapisi.gov.tr/isealim",
