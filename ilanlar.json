@@ -1413,6 +1413,53 @@
    "id": "hmb-hazine-kontrolor"
   },
   {
+   "aGrubu": true,
+   "adimlar": [
+    "28 Aralık 2026 08:30 – 8 Ocak 2027 23:59 arasında kariyerkapisi.gov.tr üzerinden başvur",
+    "Sınava giriş bilgilerini yazılı sınavdan en az 15 gün önce takip et",
+    "11 Nisan 2027 yazılı sınavına Ankara'da gir (sabah ve öğleden sonra oturumları)",
+    "Yazılıyı geçersen sözlü sınava katıl"
+   ],
+   "basTarih": "2026-12-28",
+   "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "belgeler": [
+    "e-Devlet'ten çekilen mezuniyet ve KPSS bilgileri",
+    "Kariyer Kapısı başvuru formu"
+   ],
+   "boy": false,
+   "cvEslesme": "Excel ve veri analizi becerileri mali denetim ve raporlama işlerinde işe yarar.",
+   "deneyimYil": 0,
+   "ehliyetB": false,
+   "eklenme": "2026-12-11T08:51:00+03:00",
+   "il": "Ankara",
+   "kadro": "Stajyer muhasebat kontrolörü",
+   "kategori": [
+    "uzman-yrd"
+   ],
+   "kaynak": "https://ilan.memurlar.net/ilan/87208/hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak.html",
+   "kontenjan": "10 (+5 yedek)",
+   "kontrol": [
+    "2025 veya 2026 KPSS P48 en az 80 isteniyor; A grubu puanın yok",
+    "Kabul edilen fakülteler: iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk veya denkliği kabul edilen 4 yıllık fakülteler; İİSBF diplomanın denkliğini resmi ilandan kontrol et",
+    "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak gerekiyor"
+   ],
+   "kpssSart": "var",
+   "kurum": "Hazine ve Maliye Bakanlığı · Muhasebat Kontrolörleri Kurulu",
+   "kurumBilgi": "Muhasebat Kontrolörleri Kurulu, Hazine ve Maliye Bakanlığı'na bağlı olarak kamu idarelerinin muhasebe ve mali işlemlerini denetler.",
+   "minPuan": 80,
+   "ozet": "Hazine ve Maliye Bakanlığı, KPSS P48 en az 80 puanı olan iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme ve hukuk mezunları arasından yazılı ve sözlü sınavla 10 stajyer muhasebat kontrolörü alacak. Başvurular 28 Aralık 2026 – 8 Ocak 2027 arasında Kariyer Kapısı üzerinden yapılacak.",
+   "puanTurleri": [],
+   "sertifika": false,
+   "sinav": "Yazılı sınav 11 Nisan 2027, Ankara (iki oturum); ardından sözlü sınav.",
+   "sonTarih": "2027-01-08",
+   "sozlesme": "kadro",
+   "tur": "kurum",
+   "yasUst": 35,
+   "ybs": "iibf",
+   "ydsMin": null,
+   "id": "hmb-muhasebat-kontrolor-2027"
+  },
+  {
    "aGrubu": false,
    "adimlar": [
     "Resmi ilan metnini HSK sitesinden oku, kadro bazındaki bölüm ve sertifika şartını kontrol et.",
